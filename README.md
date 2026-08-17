@@ -1,2 +1,2 @@
-# git-treinamento
-Repositório de treinamento para o estudo de git/github
+# Git Treinamento
+Este projeto está sendo usado para estudar git/github.
